@@ -1,5 +1,3 @@
-WIP
-<br>
 <br>
 <h4 align="center">
 <a href="https://devoteds.straw.page"><img src="https://img.shields.io/badge/strawpg-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>  ⊹ ࣪ ˖ <a href="https://noelleholidays.atabook.org/?page=1"><img src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>
@@ -38,15 +36,14 @@ WIP
    title="art by @uradipocere"
    align="center"/>
 <h4 align="center">
-$\color{#ff0101}{\text{"VGVsbCBtZSB0byBncm93IFdpbmdzLi4uIEFuZCBsZXQncyBmbHkgb3V0IG9mIHRoaXMgc3R1cGlkIHRvd24u"}}$
+$\color{#ff0101}{\text{KiB0ZWxsIG1lIHRvIGdyb3cgV2luZ3MK}}$ <br>
+$\color{#ff0101}{\text{꒰১}}$ <img src="https://files.catbox.moe/98d1sc.gif"width="20"> $\color{#ff0101}{\text{໒꒱}}$
    <br>
    <br>
-</td>
-</tr>
-  
-<tr>
-<td align="center">
-= <!-- BOTTOM BOTTOM BOTTOM -->
 </td>
 </tr>
 </table>
+
+<img src="https://files.catbox.moe/le6p4b.png"
+ width="400"
+ align="center"/>
