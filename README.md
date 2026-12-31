@@ -38,7 +38,7 @@ WIP
    title="art by @uradipocere"
    align="center"/>
 <h4 align="center">
-   <img src="https://neckdoll.zombie.jp/material/line/line-gekka/line-gekka-red1.gif" width="300">
+$\color{#ff0101}{\text{"VGVsbCBtZSB0byBncm93IFdpbmdzLi4uIEFuZCBsZXQncyBmbHkgb3V0IG9mIHRoaXMgc3R1cGlkIHRvd24u"}}$
    <br>
    <br>
 </td>
