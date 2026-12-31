@@ -23,3 +23,30 @@ WIP
 <img src="https://i.postimg.cc/3wV744Pv/red.png" width="200" align="center">
   <h4 align="center">
 <img src="https://komarev.com/ghpvc/?username=PR0CEED&style=flat-circle&color=ff0101&label=ㅤsavesㅤ" alt="profile view counter" width="80">
+
+<div align="center">
+<br>
+  
+<table align="center">
+<caption></caption>
+  
+<tr>
+<td align="center">
+   <br>
+<img src="https://cdn.discordapp.com/attachments/1299711448288854079/1588148857697468597/pobrany_plik_5.jpg?ex=6b378662&is=6b3634e2&hm=8079a8b128e65a4fea7bc1a1503114b743f9d0c9b8767e9ff052a7cb9c2a064f&"
+   width="400"
+   title="art by @uradipocere"
+   align="center"/>
+<h4 align="center">
+   <img src="https://neckdoll.zombie.jp/material/line/line-gekka/line-gekka-red1.gif" width="300">
+   <br>
+   <br>
+</td>
+</tr>
+  
+<tr>
+<td align="center">
+= <!-- BOTTOM BOTTOM BOTTOM -->
+</td>
+</tr>
+</table>
