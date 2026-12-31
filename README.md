@@ -1,6 +1,8 @@
 WIP
 <br>
 <br>
+<h4 align="center">
+<a href="https://devoteds.straw.page"><img src="https://img.shields.io/badge/strawpg-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>  ⊹ ࣪ ˖ <a href="https://noelleholidays.atabook.org/?page=1"><img src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>
    <div id="header"align="center">
 </p>
 <table>
